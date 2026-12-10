@@ -1,0 +1,111 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <radialGradient id="orbCoral">
+      <stop stop-color="#FF625E" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#FF625E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbPurple">
+      <stop stop-color="#B86BBE" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#B86BBE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#101018" stroke-opacity=".045"/>
+    </pattern>
+
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="86" y2="0">
+      <stop offset="0" stop-color="#FFF58A"/>
+      <stop offset=".35" stop-color="#FF625E"/>
+      <stop offset=".7" stop-color="#E72F91"/>
+      <stop offset="1" stop-color="#B86BBE"/>
+    </linearGradient>
+
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-14" y="-14" width="116" height="76">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#E72F91" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <style>
+    .spark {
+      fill: none;
+      stroke: rgba(16,16,24,.55);
+      stroke-width: 5.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: .07 .93;
+      animation: trace 3s linear infinite;
+    }
+    @keyframes trace {
+      to { stroke-dashoffset: -1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .spark { animation: none; opacity: 0; }
+    }
+  </style>
+
+  <rect width="1280" height="320" fill="#F3F1EC"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+
+  <!-- Ambient orbs -->
+  <circle cx="70" cy="20" r="260" fill="url(#orbCoral)"/>
+  <circle cx="1190" cy="320" r="260" fill="url(#orbPurple)"/>
+  <circle cx="1050" cy="-70" r="170" fill="url(#orbCoral)"/>
+
+  <!-- Fine lines -->
+  <path d="M40 0V320 M1240 0V320" stroke="#101018" stroke-opacity=".22"/>
+  <path d="M80 255H390 Q470 255 510 295"
+        fill="none" stroke="#101018" stroke-opacity=".24"/>
+  <path d="M890 25H1110" stroke="#101018" stroke-opacity=".18"/>
+  <path d="M920 35V95 M950 35V95 M980 35V95 M1010 35V95"
+        stroke="#101018" stroke-opacity=".12"/>
+
+  <!-- Orbit -->
+  <ellipse cx="1080" cy="160" rx="245" ry="115"
+    transform="rotate(-22 1080 160)"
+    fill="none" stroke="#101018" stroke-opacity=".18"
+    stroke-dasharray="2 7"/>
+
+  <path d="M790 320 Q900 210 1080 190 T1280 70"
+    fill="none" stroke="#C21F78" stroke-opacity=".65"/>
+  <circle cx="1080" cy="190" r="4" fill="#C21F78"/>
+
+  <!-- SMN continuous-motion logo: original path and motion -->
+  <g transform="translate(588 130) scale(1.35)">
+    <g transform="translate(42.5 24) rotate(-2) scale(1.06) translate(-42.5 -24)"
+       filter="url(#glow)">
+      <path class="spark" pathLength="1"
+        d="M25 12 C25 5 5 5 5 15 C5 24 26 22 26 32 C26 40 29 42 34 42 L34 6 L46 27 L58 6 L58 42 L58 6 L80 42 L80 6"/>
+      <path
+        d="M25 12 C25 5 5 5 5 15 C5 24 26 22 26 32 C26 40 29 42 34 42 L34 6 L46 27 L58 6 L58 42 L58 6 L80 42 L80 6"
+        fill="none" stroke="url(#g)" stroke-width="3.4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Accents -->
+  <g>
+    <circle cx="95" cy="105" r="3" fill="#FFF58A"/>
+    <circle cx="95" cy="125" r="3" fill="#FF625E"/>
+    <circle cx="95" cy="145" r="3" fill="#E72F91"/>
+    <circle cx="95" cy="165" r="3" fill="#B86BBE"/>
+    <circle cx="95" cy="185" r="3" fill="#59B9AB"/>
+    <circle cx="95" cy="205" r="3" fill="#99E86F"/>
+  </g>
+
+  <!-- Star -->
+  <path d="M1120 55V105 M1095 80H1145" stroke="#C21F78" stroke-opacity=".8"/>
+  <path d="M1120 65 C1123 76 1124 77 1135 80 C1124 83 1123 84 1120 95 C1117 84 1116 83 1105 80 C1116 77 1117 76 1120 65Z"
+        fill="#101018"/>
+
+  <!-- Crosshair -->
+  <path d="M180 65H220 M200 45V85" stroke="#59B9AB" stroke-opacity=".8"/>
+  <circle cx="200" cy="65" r="3" fill="#59B9AB"/>
+
+  <!-- Mono details -->
+  <g font-family="monospace" font-size="13" fill="#575463" opacity=".8">
+    <text x="150" y="285">&lt;/&gt;</text>
+    <text x="1090" y="275">{ }</text>
+  </g>
+  <path d="M260 285H390" stroke="#C21F78" stroke-opacity=".7"/>
+  <circle cx="390" cy="285" r="3" fill="#C21F78"/>
+</svg>
