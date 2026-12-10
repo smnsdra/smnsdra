@@ -2,7 +2,6 @@
 <div align="center">
 <p align="center">
   <img src="assets/banner-dark.svg#gh-dark-mode-only" width="100%" alt="SMN">
-  <img src="assets/banner-light.svg#gh-light-mode-only" width="100%" alt="SMN">
 </p>
 # <span style="color:#FFF58A">Sedra Samman</span>
 
