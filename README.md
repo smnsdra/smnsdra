@@ -1,8 +1,20 @@
-
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/banner-dark.svg"
+  >
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./assets/banner-light.svg"
+  >
+  <img
+    src="./assets/banner-dark.svg"
+    alt="SMN Banner"
+    width="100%"
+  >
+</picture>
 <div align="center">
-<p align="center">
-  <img src="assets/banner-dark.svg#gh-dark-mode-only" width="100%" alt="SMN">
-</p>
+
 # <span style="color:#FFF58A">Sedra Samman</span>
 
 **Full-Stack Developer · Computer Science Graduate**
