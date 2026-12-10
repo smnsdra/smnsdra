@@ -1,11 +1,11 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="./assets/banner-dark.svg"
+    srcset="banner-dark.svg"
   >
   <source
     media="(prefers-color-scheme: light)"
-    srcset="./assets/banner-light.svg"
+    srcset="banner-light.svg"
   >
   <img
     src="./assets/banner-dark.svg"
